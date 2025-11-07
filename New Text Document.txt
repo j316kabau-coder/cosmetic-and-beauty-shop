@@ -1,0 +1,8 @@
+const firebaseConfig = {
+  apiKey: "AIzaSyD6ohUKDO2XJ-87saqqQIn44iQ6LXuaT9I",
+  authDomain: "cosmetics-and-beauty-sho-6a4df.firebaseapp.com",
+  projectId: "cosmetics-and-beauty-sho-6a4df",
+  storageBucket: "cosmetics-and-beauty-sho-6a4df.firebasestorage.app",
+  messagingSenderId: "250823421101",
+  appId: "1:250823421101:web:4b10054761dc4377f56a24"
+};
